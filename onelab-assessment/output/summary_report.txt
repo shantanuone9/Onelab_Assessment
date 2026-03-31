@@ -1,0 +1,58 @@
+════════════════════════════════════════════════════════════
+  RECONCILIATION SUMMARY REPORT
+════════════════════════════════════════════════════════════
+  Platform transactions : 48
+  Bank settlements      : 49
+  Matched transactions  : 47
+  Matched settlements   : 47
+  Unmatched txns        : 1
+  Unmatched settlements : 2
+────────────────────────────────────────────────────────────
+  GAPS FOUND
+────────────────────────────────────────────────────────────
+  [MEDIUM] ambiguous_match              1 finding(s)
+  [HIGH  ] duplicate_settlement         1 finding(s)
+  [HIGH  ] orphan_refund                1 finding(s)
+  [LOW   ] rounding_mismatch            1 finding(s)
+  [MEDIUM] timing_gap                   1 finding(s)
+
+  • AMBIGUOUS_MATCH
+    Pass1: one txn matched 2 settlements
+    reference_id: REF-BA2A21DC02
+    transaction_id: TXN-D57FBBD5D2
+    settlement_ids: STL-012094845B | STL-02ECBC4715
+
+  • TIMING_GAP
+    Transaction 2024-03-29 settled 4d later on 2024-04-02
+    reference_id: REF-B2B45E2D2C
+    transaction_id: TXN-52CDF5E827
+    settlement_id: STL-F4BC1F2244
+    txn_date: 2024-03-29
+    settlement_date: 2024-04-02
+    amount: 560.02
+    day_diff: 4
+
+  • DUPLICATE_SETTLEMENT
+    2 settlements share reference_id 'REF-BA2A21DC02' and amount 2664.69
+    reference_id: REF-BA2A21DC02
+    amount: 2664.69
+    settlement_ids: STL-012094845B | STL-02ECBC4715
+    count: 2
+
+  • ROUNDING_MISMATCH
+    Batch sum differs by 0.01 across 2 txn(s) settled 2024-03-13
+    settlement_date: 2024-03-13
+    txn_count: 2
+    platform_sum: 935.10
+    settlement_sum: 935.09
+    difference: 0.01
+    transaction_ids: TXN-52D1775A45 | TXN-127D7F4CF8
+
+  • ORPHAN_REFUND
+    Refund settlement with no matching transaction
+    settlement_id: STL-CA6A455350
+    reference_id: REF-ED7000D511
+    amount: -177.96
+    settlement_date: 2024-03-08
+
+════════════════════════════════════════════════════════════

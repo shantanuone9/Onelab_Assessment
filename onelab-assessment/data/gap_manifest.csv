@@ -1,0 +1,5 @@
+type,note,original_txn,ghost_txn,dup_txn,note,type,txn_id
+timing_gap,Settled 2024-04-03 (April) for March txn 2024-03-29,,,,Settled 2024-04-03 (April) for March txn 2024-03-29,timing_gap,TXN-44D29EFF9330
+rounding_gap,"Platform net=628.60, Bank net=628.59, diff=0.01",,,,"Platform net=628.60, Bank net=628.59, diff=0.01",rounding_gap,TXN-880509AFFDD7
+duplicate_platform,Duplicate platform entry; no bank settlement,TXN-CF2274DE6077,,TXN-F71D9B74887E,Duplicate platform entry; no bank settlement,duplicate_platform,
+refund_no_original,Refund settlement with no matching platform transaction,,TXN-C64416D02432,,Refund settlement with no matching platform transaction,refund_no_original,

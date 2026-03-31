@@ -1,0 +1,2 @@
+transaction_id,customer_id,amount,currency,timestamp,status,reference_id
+TXN-5852DA2C54,CUST-8816B35D7F,1149.3,GBP,2024-03-10T00:00:00Z,failed,REF-F9CFD1A993

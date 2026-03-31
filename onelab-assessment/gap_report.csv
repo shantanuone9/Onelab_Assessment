@@ -1,0 +1,5 @@
+gap_type,severity,merchant_id,order_id,gross_amount,transaction_ids,duplicate_count,note,currency,settlement_date,platform_sum,settlement_sum,difference,txn_count,transaction_id,txn_date,status,settlement_id,net_settled_amount,transaction_ids_ref
+duplicate_transaction,HIGH,M1003,ORD-7a9cfd0c,1078.29,TXN-A34C1C6D00DB | TXN-6EB284B418D3,2,2 platform rows share order_id 'ORD-7a9cfd0c' and amount 1078.29,,,,,,,,,,,,
+rounding_mismatch,LOW,M1003,,,TXN-20E28FDE5EC2 | TXN-4146AC618615,,Batch net sum differs by 0.01 across 2 transaction(s),USD,2024-04-01,3232.73,3232.72,0.01,2,,,,,,
+unmatched_transaction,HIGH,M1003,,1078.29,,,Platform transaction with no matching bank settlement,EUR,,,,,,TXN-6EB284B418D3,2024-03-26,succeeded,,,
+unmatched_settlement,HIGH,M1001,,,,,Refund settlement with no matching platform transaction,USD,2024-03-25,,,,,,,,STL-448DE5438A,-252.55,TXN-3034E42C5AB8
